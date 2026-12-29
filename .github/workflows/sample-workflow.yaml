@@ -1,0 +1,14 @@
+name: My First GitHub Actions Workflow
+
+on:
+  push:
+    branches:
+      - master
+
+jobs:
+  print-message:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print Hello Message
+        run: echo "Hello Laxman! My first GitHub Actions workflow executed successfully."
