@@ -1,0 +1,28 @@
+name: Multiple Triggers Practice
+
+on:
+  push:
+    Branches:
+      -master
+
+  pull_request:
+    Branches:
+      -master
+
+  Workflow_dispatch:
+
+Jobs:
+  trigger-demo:
+    runs-on:ubantu-latest
+   
+    steps:
+      - name: display trigger information
+        run:
+          echo "Workflow executed successfully"
+          echo "Triggered by: ${{ github.event_name }}"
+          echo "Branch: ${{ github.ref_name }}"
+  
+
+ 
+ 
+ 
