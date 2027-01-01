@@ -2,27 +2,22 @@ name: Multiple Triggers Practice
 
 on:
   push:
-    Branches:
-      -master
+    branches:
+      - master
 
   pull_request:
-    Branches:
-      -master
+    branches:
+      - master
 
-  Workflow_dispatch:
+  workflow_dispatch:
 
-Jobs:
+jobs:
   trigger-demo:
-    runs-on:ubantu-latest
-   
+    runs-on: ubuntu-latest
+
     steps:
-      - name: display trigger information
-        run:
+      - name: Display Trigger Information
+        run: |
           echo "Workflow executed successfully"
           echo "Triggered by: ${{ github.event_name }}"
           echo "Branch: ${{ github.ref_name }}"
-  
-
- 
- 
- 
